@@ -4,7 +4,7 @@
   "description": "ECOM app backend",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon app.js"
+    "start": "node init && nodemon app.js"
   },
   "author": "Muhammad Nouman Khalid",
   "license": "ISC",
